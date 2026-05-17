@@ -1,0 +1,20 @@
+//
+//  CommandOutputViewSettingsTableCell.swift
+//  ZIGSIMPlus
+//
+//  Created by Takayosi Amagi on 2019/06/07.
+//  Copyright © 2019 1→10, Inc. All rights reserved.
+//
+
+import Foundation
+import UIKit
+
+class CommandOutputViewSettingsTableCell: UITableViewCell {
+    @IBOutlet var settingKeyLabel: UILabel!
+    @IBOutlet var settingValueLabel: UILabel!
+
+    public func setKeyValue(_ key: String?, _ value: String?) {
+        settingKeyLabel.text = " \(key ?? "")" // add padding
+        settingValueLabel.text = value
+    }
+}

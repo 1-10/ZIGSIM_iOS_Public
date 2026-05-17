@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="18122" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="4Cw-W1-YeO">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="18093"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="Stack View standard spacing" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Command Selection View Controller-->
+        <scene sceneID="nO0-sm-PVh">
+            <objects>
+                <viewController id="mba-MW-Syn" customClass="CommandSelectionViewController" customModule="ZIG_SIM_PRO" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="FCH-u6-iqn">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="808"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="brz-QX-Ylr">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="774"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="CommandCell" id="GXs-Lk-68x">
+                                        <rect key="frame" x="0.0" y="24.5" width="414" height="43.5"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="GXs-Lk-68x" id="d6X-oX-qdr">
+                                            <rect key="frame" x="0.0" y="0.0" width="414" height="43.5"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="mba-MW-Syn" id="Qbc-Bx-dVg"/>
+                                    <outlet property="delegate" destination="mba-MW-Syn" id="10U-4U-Fhl"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="XPd-KM-7cg"/>
+                        <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="brz-QX-Ylr" firstAttribute="leading" secondItem="XPd-KM-7cg" secondAttribute="leading" id="AsL-Ea-O9K"/>
+                            <constraint firstItem="brz-QX-Ylr" firstAttribute="bottom" secondItem="XPd-KM-7cg" secondAttribute="bottom" id="CAb-cN-TO1"/>
+                            <constraint firstItem="brz-QX-Ylr" firstAttribute="trailing" secondItem="XPd-KM-7cg" secondAttribute="trailing" id="Khf-S8-mJG"/>
+                            <constraint firstItem="brz-QX-Ylr" firstAttribute="top" secondItem="XPd-KM-7cg" secondAttribute="top" id="QJo-hR-cwq"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="jmw-WX-nyq"/>
+                    <connections>
+                        <outlet property="tableView" destination="brz-QX-Ylr" id="nT9-aH-cVc"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ar9-It-yWL" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1984.057971014493" y="132.58928571428572"/>
+        </scene>
+        <!--Command Detail Settings View Controller-->
+        <scene sceneID="Dtf-fQ-5Lf">
+            <objects>
+                <viewController storyboardIdentifier="CommandDetailSettingsView" id="qUZ-kx-Ls0" userLabel="Command Detail Settings View Controller" customClass="CommandDetailSettingsViewController" customModule="ZIG_SIM_PRO" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="On0-6i-BIT">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="efX-P7-3iD">
+                                <rect key="frame" x="20" y="44" width="374" height="818"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mUJ-xO-ehS" userLabel="Content View">
+                                        <rect key="frame" x="0.0" y="0.0" width="374" height="1363.5"/>
+                                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </view>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="equalSpacing" alignment="center" spacingType="standard" translatesAutoresizingMaskIntoConstraints="NO" id="vZt-4U-F9u">
+                                        <rect key="frame" x="8" y="20" width="358" height="100"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="100" id="49v-PO-Cg5"/>
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="vZt-4U-F9u" firstAttribute="leading" secondItem="efX-P7-3iD" secondAttribute="leadingMargin" id="FRD-so-dfN"/>
+                                    <constraint firstItem="vZt-4U-F9u" firstAttribute="centerX" secondItem="efX-P7-3iD" secondAttribute="centerX" id="NGM-Q6-1F7"/>
+                                    <constraint firstItem="vZt-4U-F9u" firstAttribute="trailing" secondItem="efX-P7-3iD" secondAttribute="trailingMargin" id="RyK-iP-TJJ"/>
+                                    <constraint firstItem="mUJ-xO-ehS" firstAttribute="height" secondItem="vZt-4U-F9u" secondAttribute="height" multiplier="13.6333" id="Swc-vR-O00"/>
+                                    <constraint firstItem="mUJ-xO-ehS" firstAttribute="centerX" secondItem="vZt-4U-F9u" secondAttribute="centerX" id="US8-xr-LH4"/>
+                                    <constraint firstItem="vZt-4U-F9u" firstAttribute="top" secondItem="efX-P7-3iD" secondAttribute="top" constant="20" id="bSJ-1w-e08"/>
+                                    <constraint firstAttribute="bottom" secondItem="vZt-4U-F9u" secondAttribute="bottom" constant="18" id="d6z-UB-rIC"/>
+                                    <constraint firstItem="mUJ-xO-ehS" firstAttribute="width" secondItem="vZt-4U-F9u" secondAttribute="width" multiplier="1.04469" id="k67-re-CuD"/>
+                                    <constraint firstItem="mUJ-xO-ehS" firstAttribute="top" secondItem="efX-P7-3iD" secondAttribute="top" id="lqE-de-N97"/>
+                                </constraints>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="biG-Fr-7pz"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="efX-P7-3iD" firstAttribute="top" secondItem="biG-Fr-7pz" secondAttribute="top" id="4tX-dA-R6p"/>
+                            <constraint firstItem="efX-P7-3iD" firstAttribute="bottom" secondItem="biG-Fr-7pz" secondAttribute="bottom" id="epX-84-CAm"/>
+                            <constraint firstItem="efX-P7-3iD" firstAttribute="leading" secondItem="biG-Fr-7pz" secondAttribute="leading" constant="20" id="gFX-87-w2y"/>
+                            <constraint firstItem="biG-Fr-7pz" firstAttribute="trailing" secondItem="efX-P7-3iD" secondAttribute="trailing" constant="20" id="rRQ-lf-wVv"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="stackView" destination="vZt-4U-F9u" id="QZP-KY-CBL"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="z7X-Hf-Ff2" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2842.0289855072465" y="132.58928571428572"/>
+        </scene>
+        <!--Command Selection Tab Navigation Controller-->
+        <scene sceneID="HMt-Mt-5eU">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="4Cw-W1-YeO" customClass="CommandSelectionTabNavigationController" customModule="ZIG_SIM_PRO" customModuleProvider="target" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" tag="1" title="" image="sensorLogo" id="q3R-r8-tFu">
+                        <inset key="imageInsets" minX="0.0" minY="0.0" maxX="0.0" maxY="-10"/>
+                        <inset key="largeContentSizeImageInsets" minX="0.0" minY="0.0" maxX="0.0" maxY="1"/>
+                    </tabBarItem>
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" barStyle="black" translucent="NO" id="Mxg-wu-oGO">
+                        <rect key="frame" x="0.0" y="44" width="414" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="mba-MW-Syn" kind="relationship" relationship="rootViewController" id="Isw-gH-MPM"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="xg0-nK-htS" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1073.913043478261" y="132.58928571428572"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="sensorLogo" width="39" height="47"/>
+    </resources>
+</document>
